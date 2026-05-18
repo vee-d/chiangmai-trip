@@ -1,0 +1,1573 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>치앙마이 4박 5일 · 은빈·성결·슬비</title>
+<meta name="description" content="2026년 5월 22-26일 치앙마이 4박5일 여행 일정">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #ffffff;
+  --bg-soft: #fafafa;
+  --bg-card: #ffffff;
+  --border: #ececec;
+  --border-strong: #e0e0e0;
+  --text: #1a1a1a;
+  --text-soft: #555555;
+  --text-faded: #888888;
+  --accent: #ff6b35;
+  --accent-soft: #fff1eb;
+  --green: #10a37f;
+  --green-soft: #e7f7f1;
+  --blue: #2563eb;
+  --blue-soft: #eff4ff;
+  --gold: #b8924a;
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.04);
+  --shadow: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.06), 0 2px 4px rgba(0,0,0,0.04);
+  --radius: 12px;
+  --radius-sm: 8px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  font-size: 15px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a { color: inherit; text-decoration: none; }
+
+/* === LAYOUT === */
+.wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* === HEADER === */
+header {
+  padding: 56px 0 32px;
+  border-bottom: 1px solid var(--border);
+}
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+.title-block .eyebrow {
+  font-size: 13px;
+  color: var(--accent);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+}
+h1 {
+  font-family: 'Noto Sans KR', sans-serif;
+  font-weight: 800;
+  font-size: clamp(28px, 5vw, 40px);
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+.subtitle {
+  color: var(--text-soft);
+  margin-top: 8px;
+  font-size: 15px;
+}
+.meta-pills {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--text-soft);
+  font-weight: 500;
+}
+.pill strong { color: var(--text); font-weight: 600; }
+
+/* === TRAVELERS BAR === */
+.travelers {
+  display: flex;
+  gap: 12px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+  align-items: center;
+  flex-wrap: wrap;
+}
+.travelers-label {
+  font-size: 12px;
+  color: var(--text-faded);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.traveler-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--text);
+  font-weight: 500;
+}
+.avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+}
+.avatar.b2 { background: var(--green); }
+.avatar.b3 { background: var(--blue); }
+
+/* === DAY TABS === */
+.tabs-section {
+  padding: 32px 0 0;
+  position: sticky;
+  top: 0;
+  background: var(--bg);
+  z-index: 10;
+  border-bottom: 1px solid var(--border);
+}
+.tabs {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding-bottom: 0;
+  margin-bottom: -1px;
+}
+.tabs::-webkit-scrollbar { display: none; }
+.tab {
+  flex-shrink: 0;
+  padding: 14px 18px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--text-faded);
+  font-weight: 500;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s;
+  white-space: nowrap;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  align-items: flex-start;
+}
+.tab:hover { color: var(--text); }
+.tab.active {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+  font-weight: 600;
+}
+.tab .tab-num {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  opacity: 0.7;
+}
+.tab .tab-date {
+  font-size: 15px;
+  font-weight: 600;
+}
+.tab .tab-day {
+  font-size: 11px;
+  opacity: 0.7;
+}
+
+/* === SWIPER === */
+.swiper-section { padding: 32px 0 24px; }
+.swiper {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+  margin: 0 -24px;
+  padding: 0 24px;
+  gap: 0;
+}
+.swiper::-webkit-scrollbar { display: none; }
+.day-panel {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+  min-width: 100%;
+  padding-right: 8px;
+}
+
+@media (min-width: 1248px) {
+  .swiper { margin: 0; padding: 0; }
+}
+
+/* === DAY PANEL CONTENT === */
+.day-intro {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 24px;
+  padding: 20px;
+  background: var(--accent-soft);
+  border-radius: var(--radius);
+  border: 1px solid #ffe0d1;
+}
+.day-intro-icon {
+  font-size: 28px;
+  flex-shrink: 0;
+}
+.day-intro-text h2 {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: var(--text);
+}
+.day-intro-text p {
+  font-size: 14px;
+  color: var(--text-soft);
+  line-height: 1.6;
+}
+
+/* === SCHEDULE === */
+.schedule {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.event {
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 16px;
+  padding: 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: all 0.2s;
+}
+.event:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-md);
+}
+
+.event-time {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+.event-time .dur {
+  display: block;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-faded);
+  margin-top: 2px;
+}
+
+.event-body {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.event-thumb {
+  width: 100px;
+  height: 100px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-soft);
+  overflow: hidden;
+  position: relative;
+  flex-shrink: 0;
+}
+.event-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.event-thumb .thumb-fallback {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  background: linear-gradient(135deg, var(--accent-soft) 0%, #fff5ee 100%);
+}
+.event-thumb .thumb-fallback.green { background: linear-gradient(135deg, var(--green-soft) 0%, #ecfaf4 100%); }
+.event-thumb .thumb-fallback.blue { background: linear-gradient(135deg, var(--blue-soft) 0%, #f5f8ff 100%); }
+
+.event-content {
+  min-width: 0;
+}
+.event-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 4px;
+  line-height: 1.3;
+}
+.event-en {
+  font-size: 12px;
+  color: var(--text-faded);
+  margin-bottom: 8px;
+}
+.event-tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.tag {
+  font-size: 11px;
+  padding: 3px 8px;
+  background: var(--bg-soft);
+  border-radius: 999px;
+  color: var(--text-soft);
+  font-weight: 500;
+  border: 1px solid var(--border);
+}
+.tag.accent { background: var(--accent-soft); color: var(--accent); border-color: #ffd9c4; }
+.tag.green { background: var(--green-soft); color: var(--green); border-color: #c5ecde; }
+.tag.blue { background: var(--blue-soft); color: var(--blue); border-color: #d4e0ff; }
+.tag.warn { background: #fef3c7; color: #92400e; border-color: #fde68a; }
+
+.event-note {
+  font-size: 13px;
+  color: var(--text-soft);
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+.event-note strong { color: var(--text); font-weight: 600; }
+
+.event-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 12px;
+}
+.action-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 10px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text);
+  font-weight: 500;
+  transition: all 0.15s;
+}
+.action-link:hover {
+  background: var(--text);
+  color: white;
+  border-color: var(--text);
+}
+.action-link svg { width: 12px; height: 12px; }
+.action-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 0;
+  color: var(--text-faded);
+}
+
+/* === FLIGHTS SECTION === */
+.flights-section {
+  margin-top: 24px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+.flights-section h3 {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.flight-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.flight-item {
+  display: grid;
+  grid-template-columns: 70px 1fr auto;
+  gap: 12px;
+  padding: 10px 12px;
+  background: white;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  align-items: center;
+}
+.flight-who { font-weight: 600; color: var(--accent); }
+.flight-route { color: var(--text); }
+.flight-route .time { color: var(--text-faded); font-size: 12px; }
+.flight-code {
+  font-size: 11px;
+  color: var(--text-faded);
+  font-family: 'Inter', monospace;
+  background: var(--bg-soft);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+/* === BUDGET SECTION === */
+.section {
+  padding: 48px 0;
+  border-top: 1px solid var(--border);
+}
+.section h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.section .section-sub {
+  color: var(--text-faded);
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+.budget-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+@media (max-width: 768px) {
+  .budget-grid { grid-template-columns: 1fr; }
+}
+
+.budget-table {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.budget-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 16px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border);
+  align-items: center;
+}
+.budget-row:last-child { border-bottom: none; }
+.budget-row.total {
+  background: var(--accent-soft);
+  font-weight: 700;
+}
+.budget-label {
+  font-size: 14px;
+}
+.budget-label .desc {
+  display: block;
+  font-size: 12px;
+  color: var(--text-faded);
+  margin-top: 2px;
+  font-weight: 400;
+}
+.budget-amount {
+  font-size: 14px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.budget-row.total .budget-amount { color: var(--accent); font-size: 16px; }
+
+.budget-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.budget-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+.budget-card .card-label {
+  font-size: 11px;
+  color: var(--text-faded);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+.budget-card .card-amount {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text);
+}
+.budget-card .card-amount.accent { color: var(--accent); }
+.budget-card .card-sub {
+  font-size: 12px;
+  color: var(--text-faded);
+  margin-top: 2px;
+}
+
+/* === TIPS === */
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 12px;
+}
+.tip-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  transition: all 0.2s;
+}
+.tip-card:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow);
+}
+.tip-card h4 {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.tip-card p {
+  font-size: 13px;
+  color: var(--text-soft);
+  line-height: 1.6;
+}
+
+/* === FOOTER === */
+footer {
+  padding: 40px 0 60px;
+  margin-top: 40px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  color: var(--text-faded);
+  font-size: 13px;
+}
+footer .dot {
+  color: var(--accent);
+  margin: 0 8px;
+}
+
+/* === SWIPE HINT === */
+.swipe-hint {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 0 0;
+  font-size: 12px;
+  color: var(--text-faded);
+}
+.swipe-hint svg { width: 14px; height: 14px; }
+
+/* === MOBILE === */
+@media (max-width: 640px) {
+  .wrap { padding: 0 16px; }
+  header { padding: 32px 0 20px; }
+  h1 { font-size: 26px; }
+  .header-inner { flex-direction: column; align-items: flex-start; }
+  .meta-pills { width: 100%; }
+  .tab { padding: 12px 12px; }
+  .tab .tab-date { font-size: 14px; }
+  .event {
+    padding: 12px;
+    grid-template-columns: 52px 1fr;
+    gap: 10px;
+  }
+  .event-body {
+    grid-template-columns: 80px 1fr;
+    gap: 12px;
+  }
+  .event-thumb {
+    width: 80px;
+    height: 80px;
+  }
+  .event-title { font-size: 15px; }
+  .event-note { font-size: 13px; }
+  .day-intro { padding: 16px; }
+  .day-intro-icon { font-size: 24px; }
+  .swiper-section { padding: 20px 0; }
+  .section { padding: 32px 0; }
+  .flight-item { grid-template-columns: 60px 1fr; gap: 8px; }
+  .flight-code { grid-column: 2; justify-self: start; }
+}
+
+/* === PRINT === */
+@media print {
+  .tabs-section, .swipe-hint { display: none; }
+  .swiper { display: block; overflow: visible; margin: 0; padding: 0; }
+  .day-panel { page-break-inside: avoid; margin-bottom: 32px; }
+  .event:hover { box-shadow: none; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="header-inner">
+      <div class="title-block">
+        <div class="eyebrow">5월 22일 — 26일 · 2026</div>
+        <h1>치앙마이, 다섯 날</h1>
+        <p class="subtitle">올드시티에서 천천히 · 4박 5일</p>
+      </div>
+      <div class="meta-pills">
+        <span class="pill">🏨 <strong>부리라타나 호텔</strong></span>
+        <span class="pill">🚕 그랩</span>
+        <span class="pill">💵 1인 약 <strong>44만원</strong></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="travelers">
+    <span class="travelers-label">여행자</span>
+    <span class="traveler-chip"><span class="avatar">은</span>은빈</span>
+    <span class="traveler-chip"><span class="avatar b2">성</span>성결</span>
+    <span class="traveler-chip"><span class="avatar b3">슬</span>슬비</span>
+  </div>
+</div>
+
+<!-- ========== DAY TABS ========== -->
+<div class="tabs-section">
+  <div class="wrap">
+    <div class="tabs" id="tabs">
+      <button class="tab active" data-day="0">
+        <span class="tab-num">DAY 1</span>
+        <span class="tab-date">5/22</span>
+        <span class="tab-day">목 · 도착</span>
+      </button>
+      <button class="tab" data-day="1">
+        <span class="tab-num">DAY 2</span>
+        <span class="tab-date">5/23</span>
+        <span class="tab-day">금 · 합류</span>
+      </button>
+      <button class="tab" data-day="2">
+        <span class="tab-num">DAY 3</span>
+        <span class="tab-date">5/24</span>
+        <span class="tab-day">토 · 마켓</span>
+      </button>
+      <button class="tab" data-day="3">
+        <span class="tab-num">DAY 4</span>
+        <span class="tab-date">5/25</span>
+        <span class="tab-day">일 · 슬로우</span>
+      </button>
+      <button class="tab" data-day="4">
+        <span class="tab-num">DAY 5</span>
+        <span class="tab-date">5/26</span>
+        <span class="tab-day">화 · 출국</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="swipe-hint">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+  좌우로 넘겨보세요
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+</div>
+
+<!-- ========== DAY PANELS ========== -->
+<div class="swiper-section">
+  <div class="wrap">
+    <div class="swiper" id="swiper">
+
+      <!-- ====== DAY 1 ====== -->
+      <div class="day-panel">
+        <div class="day-intro">
+          <div class="day-intro-icon">✈️</div>
+          <div class="day-intro-text">
+            <h2>도착 · 짐 풀고 푹 자기</h2>
+            <p>슬비·성결 야간 입국. 첫날은 무리하지 말고 호텔만 들렀다 잠. 은빈은 다음날 아침 합류.</p>
+          </div>
+        </div>
+
+        <div class="schedule">
+
+          <div class="event">
+            <div class="event-time">20:45<span class="dur">~21:30</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <div class="thumb-fallback blue">✈️</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">치앙마이 국제공항 → 호텔</div>
+                <div class="event-en">CNX International Airport</div>
+                <div class="event-tags">
+                  <span class="tag blue">LJ0009 도착</span>
+                  <span class="tag">그랩 20분</span>
+                </div>
+                <div class="event-note">짐 찾고 그랩 호출. 호텔까지 약 20분, <strong>180–230바트</strong>. 미터 택시는 200바트로 협상.</div>
+                <div class="event-actions">
+                  <a class="action-link" href="https://www.google.com/maps/dir/?api=1&destination=Burirattana+Hotel+Chiang+Mai&travelmode=driving" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                    경로 안내
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="event">
+            <div class="event-time">21:30<span class="dur">체크인</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <img src="https://lh3.googleusercontent.com/places/ANXAkqEEGsdxqbeSF_10JClbvT0vt1jWRLg6FIRC96J1OCdGI6v6azgw14YOba8L5GfgQ44iBRkgouQGjKrrI52KIibNHs3I7u4JBrA=s400-w400-h300" alt="부리라타나 호텔" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                <div class="thumb-fallback" style="display:none">🏨</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">부리라타나 호텔 체크인</div>
+                <div class="event-en">Burirattana Hotel · ★ 4.7</div>
+                <div class="event-tags">
+                  <span class="tag green">stay</span>
+                  <span class="tag">올드시티 중심</span>
+                </div>
+                <div class="event-note">체크인 후 객실 정리. 호텔 부속 <strong>케이티(Kati)</strong>는 22시쯤 닫으니 가볍게 야식 가능. 피곤하면 무료 스낵·웰컴드링크로 마무리하고 일찍 자기.</div>
+                <div class="event-actions">
+                  <a class="action-link" href="https://www.google.com/maps/place/?q=place_id:ChIJYwllusYx2jAR_vxT8NgLak0" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                    구글맵
+                  </a>
+                  <span class="action-meta">📞 +66 53 283 579</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="flights-section">
+          <h3>✈️ 항공편 전체</h3>
+          <div class="flight-list">
+            <div class="flight-item">
+              <span class="flight-who">슬비·성결</span>
+              <span class="flight-route">인천 → 치앙마이 <span class="time">5/22 17:20 → 20:45</span></span>
+              <span class="flight-code">LJ0009</span>
+            </div>
+            <div class="flight-item">
+              <span class="flight-who">은빈</span>
+              <span class="flight-route">콜롬보 → 치앙마이 <span class="time">5/22 23:15 → 5/23 09:20</span></span>
+              <span class="flight-code">FD3440</span>
+            </div>
+            <div class="flight-item">
+              <span class="flight-who">은빈</span>
+              <span class="flight-route">치앙마이 → 콜롬보 <span class="time">5/26 16:30 → 22:15</span></span>
+              <span class="flight-code">FD140</span>
+            </div>
+            <div class="flight-item">
+              <span class="flight-who">슬비·성결</span>
+              <span class="flight-route">치앙마이 → 인천 <span class="time">5/26 21:45 → 5/27 05:05</span></span>
+              <span class="flight-code">LJ0010</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ====== DAY 2 ====== -->
+      <div class="day-panel">
+        <div class="day-intro">
+          <div class="day-intro-icon">🤗</div>
+          <div class="day-intro-text">
+            <h2>은빈 합류 · 코코넛 마켓 데이</h2>
+            <p>오전 은빈 합류 → 셋 모이는 첫날. 오후엔 금~일만 열리는 코코넛 마켓, 저녁은 도보 5분 재즈바.</p>
+          </div>
+        </div>
+
+        <div class="schedule">
+
+          <div class="event">
+            <div class="event-time">09:30<span class="dur">합류</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <div class="thumb-fallback">🤗</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">은빈 공항 도착 → 호텔 합류</div>
+                <div class="event-en">Reunion at the hotel</div>
+                <div class="event-tags">
+                  <span class="tag blue">FD3440 도착</span>
+                </div>
+                <div class="event-note">은빈 9:20 도착 → 그랩으로 호텔 이동. 슬비·성결은 여유롭게 일어나서 객실에서 인사. 짐 풀고 한숨 돌리기.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="event">
+            <div class="event-time">11:30<span class="dur">90분</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <img src="https://lh3.googleusercontent.com/places/ANXAkqGVaSU4AIGlyM0bWF3QzDKL9pvFsIdOa86jCdURxCHUQdDLHQctA34Z5XRRG7iI77KA0Ig22risn9YmhNcE7nVeU9QjyeTcW1I=s400-w400-h300" alt="Kati" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                <div class="thumb-fallback" style="display:none">🥞</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">케이티 (호텔 부속 브런치)</div>
+                <div class="event-en">Kati at Burirattana · ★ 4.7</div>
+                <div class="event-tags">
+                  <span class="tag accent">brunch</span>
+                  <span class="tag green">호텔 내</span>
+                </div>
+                <div class="event-note">외부 손님도 줄 서는 호텔 부속 브런치 맛집. 오믈렛·카오소이·베네딕트. 합류 기념 식사로 좋음. 호텔 밖 안 나가서 컨디션 회복.</div>
+                <div class="event-actions">
+                  <a class="action-link" href="https://www.google.com/maps/place/?q=place_id:ChIJYwllusYx2jAR_vxT8NgLak0" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                    구글맵
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="event">
+            <div class="event-time">13:30<span class="dur">2시간</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <div class="thumb-fallback green">🥥</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">코코넛 마켓</div>
+                <div class="event-en">Coconut Market · ★ 4.5</div>
+                <div class="event-tags">
+                  <span class="tag warn">금·토·일만 운영</span>
+                  <span class="tag">8:00–15:00</span>
+                  <span class="tag">그랩 12분</span>
+                </div>
+                <div class="event-note">코코넛 나무 사이로 펼쳐진 차분한 마켓. 핸드메이드 소품, 로컬 음식, 아기 염소 농장. <strong>오후 1시 30분부터 가게들 닫기 시작</strong>하니 1시 반엔 도착하기. 그랩 ~120바트.</div>
+                <div class="event-actions">
+                  <a class="action-link" href="https://www.google.com/maps/place/?q=place_id:ChIJ17wP5wo72jARo8mP57b2j14" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                    구글맵
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="event">
+            <div class="event-time">16:00<span class="dur">2시간</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <div class="thumb-fallback green">🏊</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">호텔 풀 & 낮잠</div>
+                <div class="event-en">Pool time at the hotel</div>
+                <div class="event-tags">
+                  <span class="tag green">필수 휴식</span>
+                </div>
+                <div class="event-note">한낮 가장 더운 시간(35℃+)은 호텔에서. 풀 1시간 → 샤워 → 객실 낮잠. 첫날 무리하면 다음날 무너지니까 무조건 쉬어가기.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="event">
+            <div class="event-time">19:00<span class="dur">75분</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZMpoYfbYTvZrD2dduMjkfSSpkQJi3muDqW7CEXs_CW1sidyp0AIDL-5iyF5YIa6-dOzXRqi7il8kfRQ15X208zZR6lo5pl49LarJKc0sfrrzV0wnxuXHiTioV38cYxkWW5la2xKc4N_6ARj=s400-w400-h300" alt="떠이딤섬" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                <div class="thumb-fallback" style="display:none">🥟</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">떠이딤섬 (저녁)</div>
+                <div class="event-en">Toey Dim Sum · ★ 4.3</div>
+                <div class="event-tags">
+                  <span class="tag accent">dinner</span>
+                  <span class="tag">그랩 5분</span>
+                </div>
+                <div class="event-note">로컬 딤섬집. 가격 정말 저렴(찐 29바트·튀김 80바트). 맥주와 잘 맞음. 추천: 새우롤, 커스터드 바오번. <strong>현금 권장.</strong></div>
+                <div class="event-actions">
+                  <a class="action-link" href="https://www.google.com/maps/place/?q=place_id:ChIJNQCZKQow2jAR2v6bJJRoWvQ" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                    구글맵
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="event">
+            <div class="event-time">20:45<span class="dur">90분</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZN3FGPyEDMSHreM1nDY82uDEZ94CcMXcwDI5rvlKqCUXuNCvhCf86IXCKEDYnejn1M7ZMxKPueyeCcfNnwFKdKUUGd4gf8jOz42Xw4e7iHLTNhCoZHyOiH2XZo7oqC1KMJgeRK_UGjl11CMk6iMPFJhRg=s400-w400-h300" alt="MaHoRee" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                <div class="thumb-fallback" style="display:none">🎷</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">마호리 재즈바</div>
+                <div class="event-en">MaHoRee city of music · ★ 4.6</div>
+                <div class="event-tags">
+                  <span class="tag accent">live jazz</span>
+                  <span class="tag green">호텔 도보 5분</span>
+                </div>
+                <div class="event-note">노스게이트 재즈바 운영진의 새 매장. 매일 라인업 바뀜. 칵테일 ~350바트, 맥주 ~250바트. <strong>자리 잡으려면 9시 전 도착.</strong> 인스타에서 라인업 확인 가능.</div>
+                <div class="event-actions">
+                  <a class="action-link" href="https://www.google.com/maps/place/?q=place_id:ChIJM0vyGd072jARS13ZH8daFYw" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                    구글맵
+                  </a>
+                  <span class="action-meta">매일 18:30–24:00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ====== DAY 3 ====== -->
+      <div class="day-panel">
+        <div class="day-intro">
+          <div class="day-intro-icon">🛍️</div>
+          <div class="day-intro-text">
+            <h2>토요일 한정 마켓 황금 일정</h2>
+            <p>징짜이 마켓(주말만) + 우알라이 토요 야시장(토요일만)을 한 번에. 한낮은 풀에서 쉬기.</p>
+          </div>
+        </div>
+
+        <div class="schedule">
+
+          <div class="event">
+            <div class="event-time">10:30<span class="dur">조식</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <img src="https://lh3.googleusercontent.com/places/ANXAkqGVaSU4AIGlyM0bWF3QzDKL9pvFsIdOa86jCdURxCHUQdDLHQctA34Z5XRRG7iI77KA0Ig22risn9YmhNcE7nVeU9QjyeTcW1I=s400-w400-h300" alt="Kati" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                <div class="thumb-fallback" style="display:none">🍳</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">호텔 조식 또는 케이티</div>
+                <div class="event-en">Slow morning at Kati</div>
+                <div class="event-tags">
+                  <span class="tag green">호텔 내</span>
+                </div>
+                <div class="event-note">늦게 일어나서 호텔 조식 또는 케이티. 천천히 시작하는 토요일.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="event">
+            <div class="event-time">12:00<span class="dur">60분</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <img src="https://lh3.googleusercontent.com/places/ANXAkqFqx20hZ1YeH69KQmS5TIPeq4bweVXT13om28JPtlv_kbBvOUCjROMgOU6LgsYHyRioS8HQM8zhA99EBU98L5tGL-uMnqLB-a4=s400-w400-h300" alt="차다" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                <div class="thumb-fallback" style="display:none">🥗</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">차다 베지테리언 (점심)</div>
+                <div class="event-en">Chada Vegetarian · ★ 4.8</div>
+                <div class="event-tags">
+                  <span class="tag accent">lunch</span>
+                  <span class="tag">도보 5분</span>
+                  <span class="tag warn">현금만</span>
+                </div>
+                <div class="event-note">두부덮밥·그린커리·쏨땀. 양이 많아 셋이 2–3개 시켜 나눠먹기. 향신료 부담스러우면 mild 요청 가능. <strong>현금만 받음.</strong></div>
+                <div class="event-actions">
+                  <a class="action-link" href="https://www.google.com/maps/place/?q=place_id:ChIJ56ZVVPY72jARTKcGKZZB_Fo" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                    구글맵
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="event">
+            <div class="event-time">13:30<span class="dur">2.5시간</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <div class="thumb-fallback green">🌴</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">호텔 풀 & 낮잠</div>
+                <div class="event-en">Pool time</div>
+                <div class="event-tags">
+                  <span class="tag green">필수 휴식</span>
+                </div>
+                <div class="event-note">한낮은 무조건 호텔. 13–16시 외출은 체력만 깎임. 풀 → 샤워 → 낮잠 루틴.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="event">
+            <div class="event-time">16:00<span class="dur">2시간</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZNzdC4iFzjvc3iUYWW1_RXLudSMjdANx3IW30NuVcjDhSrPQwsUtUY2sy6hmq5r9WGx7q_PuR9m3LPrtXErWLKUcdTonz5DQ2xUnlB6p-lTUo-dGKgxJgk7j65TB-JBytwttfHFZRuG43Zpsqw=s400-w400-h300" alt="징짜이" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                <div class="thumb-fallback" style="display:none">🛍️</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">징짜이 마켓</div>
+                <div class="event-en">Jing Jai Market · ★ 4.5</div>
+                <div class="event-tags">
+                  <span class="tag warn">토·일 한정</span>
+                  <span class="tag">그랩 10분</span>
+                </div>
+                <div class="event-note">압도적 규모의 수공예 마켓. 가죽·도자기·린넨·향초 등 작가 직접 판매. 먹거리도 좋음. <strong>토요일 6:30–22:00 운영</strong>이라 늦은 오후 가도 OK.</div>
+                <div class="event-actions">
+                  <a class="action-link" href="https://www.google.com/maps/place/?q=place_id:ChIJzfxey8A62jARBouRzNKxv58" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                    구글맵
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="event">
+            <div class="event-time">18:30<span class="dur">30분</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <div class="thumb-fallback">👜</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">호텔 잠깐 복귀</div>
+                <div class="event-en">Drop off shopping</div>
+                <div class="event-note">짐 두고 가벼운 옷으로. 야시장 가는 길에 비 올 수 있으니 우산 챙기기.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="event">
+            <div class="event-time">19:30<span class="dur">2시간</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZOgeNNd3vTayodrqqF9rz9m3i5GgQBuMULnBIyY5OnaGEjT2f1s0TlqrHIkQ4IEKFkirEwuUj5RcLDAnFmN772mnSv7LUBOmlCvt1kYd2ipJLOj_3wF2rySFZd1hDUmBUVfDbRINGowx88IUPQ=s400-w400-h300" alt="우알라이" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                <div class="thumb-fallback" style="display:none">🌃</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">우알라이 토요 야시장 (저녁)</div>
+                <div class="event-en">Wua Lai Saturday Walking Street · ★ 4.5</div>
+                <div class="event-tags">
+                  <span class="tag warn">토요일만</span>
+                  <span class="tag green">호텔 도보 12분</span>
+                </div>
+                <div class="event-note">먹거리·옷·기념품·라이브 음악. <strong>저녁은 길거리 음식으로 해결</strong>: 코코넛 디저트, 팟타이, 꼬치. 발 아파지면 중간에 30분 발마사지(150바트).</div>
+                <div class="event-actions">
+                  <a class="action-link" href="https://www.google.com/maps/place/?q=place_id:ChIJ_5-9gHUw2jARGOGQoIf_O4Q" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                    구글맵
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ====== DAY 4 ====== -->
+      <div class="day-panel">
+        <div class="day-intro">
+          <div class="day-intro-icon">🧖</div>
+          <div class="day-intro-text">
+            <h2>슬로우 데이 · 호텔 반경 50m</h2>
+            <p>일요 워킹스트리트가 호텔 정문 바로 앞! 스파도 호텔 같은 건물. 멀리 안 나가는 힐링 데이.</p>
+          </div>
+        </div>
+
+        <div class="schedule">
+
+          <div class="event">
+            <div class="event-time">10:30<span class="dur">90분</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <div class="thumb-fallback blue">☕</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">블루커피 올드타운 (브런치)</div>
+                <div class="event-en">Blue Coffee At Old Town · ★ 4.8</div>
+                <div class="event-tags">
+                  <span class="tag green">호텔 길 건너</span>
+                  <span class="tag accent">cafe</span>
+                </div>
+                <div class="event-note"><strong>호텔 정문 길 건너편!</strong> 미니멀하고 차분한 분위기. 라떼아트가 예쁘고 커피 맛도 진심. 카푸치노 80바트, 평점 4.8.</div>
+                <div class="event-actions">
+                  <a class="action-link" href="https://www.google.com/maps/place/?q=place_id:ChIJDy8CbgA72jARoddjYtRWFCU" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                    구글맵
+                  </a>
+                  <span class="action-meta">매일 7:30–20:30</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="event">
+            <div class="event-time">12:30<span class="dur">45분</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZNUijIKnVFADtPlSPMpbdbEpx9qFD-DqClDalGwkKRj9KVnmtYTgFeBGpO0PyFxKuCaW2B3IcZ1ASaWOyGrYeOobGpsrCHB8sI7rmTaGeEGrTtxRN894s3MlmPh4zae7hwXe8YZL-ADMIVJPA=s400-w400-h300" alt="체디루앙" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                <div class="thumb-fallback" style="display:none">🛕</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">왓 체디루앙</div>
+                <div class="event-en">Wat Chedi Luang · ★ 4.7</div>
+                <div class="event-tags">
+                  <span class="tag green">호텔 도보 5분</span>
+                  <span class="tag">입장료 50바트</span>
+                </div>
+                <div class="event-note">600년 된 거대 폐허 사원. 어깨·무릎 가리는 옷 필수(스카프 1장이면 OK). 사진 명소.</div>
+                <div class="event-actions">
+                  <a class="action-link" href="https://www.google.com/maps/place/?q=place_id:ChIJFRQRM5k62jARuqhLBJpw91w" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                    구글맵
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="event">
+            <div class="event-time">13:30<span class="dur">2.5시간</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <div class="thumb-fallback green">🏊‍♀️</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">호텔 풀 & 룸서비스 점심</div>
+                <div class="event-en">Long pool break</div>
+                <div class="event-tags">
+                  <span class="tag green">긴 휴식</span>
+                </div>
+                <div class="event-note">제일 더운 시간 호텔에서. 룸서비스 또는 케이티. 셋이 풀에서 수다, 객실에서 낮잠.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="event" style="border:2px solid #ffd9c4; background: linear-gradient(180deg, #fffbf8 0%, #fff 100%);">
+            <div class="event-time">16:30<span class="dur">2시간</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <div class="thumb-fallback">💆‍♀️</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">부리다라 스파 ⭐</div>
+                <div class="event-en">BURI DHARA SPA · ★ 4.9</div>
+                <div class="event-tags">
+                  <span class="tag accent">호텔 같은 건물!</span>
+                  <span class="tag">massage</span>
+                </div>
+                <div class="event-note"><strong>호텔과 같은 건물 = 객실에서 도보 0분.</strong> 평점 4.9. 셋이 함께 오일 마사지+족욕 패키지 예약. 호텔 게스트 할인 가능성 있으니 프론트에 확인. <strong>오전 중 카카오/전화로 미리 예약 권장.</strong></div>
+                <div class="event-actions">
+                  <a class="action-link" href="https://www.google.com/maps/place/?q=place_id:ChIJrc00yuc72jARniJpwJC8q5I" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                    구글맵
+                  </a>
+                  <span class="action-meta">📞 +66 63 004 7089</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="event">
+            <div class="event-time">19:00<span class="dur">2.5시간</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZMnsAtq4sKBj-ldsmGjF4G5w9qz60StwJIePLiQbsY4b-DC3RPEmoMFMDtoW2carD8FNHfCk5WJ9VKTvRPXL-SMwE4pBglXQlC4hIW8M61UWrUfA1l_eI7dLl8x84pLJ548cVv9MMs8ZgjBqbGgmR9yTQ=s400-w400-h300" alt="일요 워킹스트리트" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                <div class="thumb-fallback" style="display:none">🌃</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">일요일 워킹스트리트</div>
+                <div class="event-en">Sunday Walking Street · ★ 4.6</div>
+                <div class="event-tags">
+                  <span class="tag warn">일요일만 (17–22시)</span>
+                  <span class="tag accent">호텔 정문 앞!</span>
+                </div>
+                <div class="event-note"><strong>호텔 문 열고 나가면 바로 시장.</strong> 푸드코트 구역에서 카오소이·팟타이·망고스티키라이스 다 해결. 짐 무거우면 객실에 두고 부담없이 왔다갔다. 객실 발코니에서도 시장이 보임.</div>
+                <div class="event-note" style="color: #92400e; background: #fef3c7; padding: 8px 10px; border-radius: 6px; margin-top: 8px;">⚠️ 일요일 저녁엔 호텔 앞 차량 통제. 월요일 아침 그랩 호출 시 1–2블록 걸어 나가야 할 수 있음(짐 미리 정리).</div>
+                <div class="event-actions">
+                  <a class="action-link" href="https://www.google.com/maps/place/?q=place_id:ChIJcw-RKNA72jARFqCee_2Hr7E" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                    구글맵
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ====== DAY 5 ====== -->
+      <div class="day-panel">
+        <div class="day-intro">
+          <div class="day-intro-icon">👋</div>
+          <div class="day-intro-text">
+            <h2>마지막 날 · 시간차 출국</h2>
+            <p>12시 체크아웃, 짐은 호텔 보관. 은빈 16:30 / 슬비·성결 21:45 출국. 마지막 쇼핑·마사지·만찬.</p>
+          </div>
+        </div>
+
+        <div class="schedule">
+
+          <div class="event">
+            <div class="event-time">09:00<span class="dur">75분</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <img src="https://lh3.googleusercontent.com/places/ANXAkqGVaSU4AIGlyM0bWF3QzDKL9pvFsIdOa86jCdURxCHUQdDLHQctA34Z5XRRG7iI77KA0Ig22risn9YmhNcE7nVeU9QjyeTcW1I=s400-w400-h300" alt="Kati" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                <div class="thumb-fallback" style="display:none">🥐</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">케이티 마지막 조식</div>
+                <div class="event-en">Last breakfast at Kati</div>
+                <div class="event-tags">
+                  <span class="tag green">호텔 내</span>
+                </div>
+                <div class="event-note">마지막 날 여유롭게 호텔 조식. 셋이 사진 많이 찍기.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="event">
+            <div class="event-time">10:30<span class="dur">90분</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <div class="thumb-fallback">🎨</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">PLAY WORKS + 아카아마 커피</div>
+                <div class="event-en">PLAYWORKS Shop & Akha Ama Coffee</div>
+                <div class="event-tags">
+                  <span class="tag accent">shopping</span>
+                  <span class="tag">님만 · 그랩 10분</span>
+                </div>
+                <div class="event-note">삼남매 운영 아트프린트·티셔츠·엽서 편집숍. 마지막 기념품·선물. 도보 거리에 <strong>아카아마 커피</strong>도 있어서 함께 묶음.</div>
+                <div class="event-actions">
+                  <a class="action-link" href="https://www.google.com/maps/place/?q=place_id:ChIJey3kv2E62jAR3VrFAB7vPhg" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                    PLAY WORKS
+                  </a>
+                  <a class="action-link" href="https://www.google.com/maps/place/?q=place_id:ChIJtchymZI62jARRht1e_ZZoEI" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                    아카아마
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="event">
+            <div class="event-time">12:00<span class="dur">체크아웃</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <div class="thumb-fallback">🧳</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">호텔 체크아웃 + 짐 보관</div>
+                <div class="event-en">Checkout & luggage storage</div>
+                <div class="event-note">호텔에 짐 무료 보관. 출국까지 가볍게 다니기.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="event">
+            <div class="event-time">12:30<span class="dur">60분</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZMNSh8hqaXZ9b6CSfN4Jh1HudBcoJnfbPuBkQFfYCOeep3QSlIMQJEGyI-9mxM7rn92XtrckMLPt6_93bUnUlpdZcig9Kkvbd01aMJWKIMQvlhDwCg4ZD_OPfe11RxFGB5Q2ZYiYDnVGyWyItpoWTSr-A=s400-w400-h300" alt="카오소이" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                <div class="thumb-fallback" style="display:none">🍜</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">카오소이 쿤야이 (점심)</div>
+                <div class="event-en">Khao Soi Khun Yai · ★ 4.6</div>
+                <div class="event-tags">
+                  <span class="tag accent">lunch</span>
+                  <span class="tag warn">14시까지만</span>
+                </div>
+                <div class="event-note">치앙마이 대표 카오소이. 평일에도 줄 서니까 일찍 가기. 그랩 5분.</div>
+                <div class="event-actions">
+                  <a class="action-link" href="https://www.google.com/maps/place/?q=place_id:ChIJX4UC5ZA62jARc0S5-3rUIok" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                    구글맵
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="event" style="border: 2px solid #d4e0ff; background: linear-gradient(180deg, #f9fbff 0%, #fff 100%);">
+            <div class="event-time">14:00<span class="dur">은빈</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <div class="thumb-fallback blue">✈️</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">은빈 → 공항 · 콜롬보행</div>
+                <div class="event-en">FD140 · 16:30 출국</div>
+                <div class="event-tags">
+                  <span class="tag blue">은빈 출국</span>
+                </div>
+                <div class="event-note">호텔에서 짐 픽업 → 공항 그랩 20분 → 2시간 전 도착. 슬비·성결과 여기서 헤어짐 🥹</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="event">
+            <div class="event-time">15:30<span class="dur">90분</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <img src="https://lh3.googleusercontent.com/places/ANXAkqE9M4yYeARAN1an8wCramACRbIIlcxz_iVcXrq762b4YtMM0Ipz_oLeJtrIsn5LNsW-LQg7rTP0BRj5kZtkr8yMJRvz9oEQ5SM=s400-w400-h300" alt="Lila" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                <div class="thumb-fallback" style="display:none">💆</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">릴라 타이마사지 (슬비·성결)</div>
+                <div class="event-en">Lila Thai Massage · ★ 4.7</div>
+                <div class="event-tags">
+                  <span class="tag green">호텔 도보 6분</span>
+                  <span class="tag">massage</span>
+                </div>
+                <div class="event-note">깔끔하고 합리적. 타이마사지 60분 350바트 또는 오일 90분 700바트. 비행기 타기 전 몸 풀기.</div>
+                <div class="event-actions">
+                  <a class="action-link" href="https://www.google.com/maps/place/?q=place_id:ChIJm2qnj5862jAR_e9oKl8pXAo" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                    구글맵
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="event">
+            <div class="event-time">18:00<span class="dur">90분</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZMc7DYiRUpe9YAgdNNzDdXVxHgNqXzBeH03IzpcbjZ0RsreBJOkxfwAWX_YsmkjSpxXAk5--1xDV_fqAlUVnfwaIj-5jxPca9Q-vN8AQcRkiFk90Npy1-20huBsf54-KfVMWKvgwK0jXqdBrQ=s400-w400-h300" alt="Bar.San" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                <div class="thumb-fallback" style="display:none">🍸</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">Bar.San (마지막 만찬)</div>
+                <div class="event-en">Bar.San · ★ 4.8</div>
+                <div class="event-tags">
+                  <span class="tag accent">아시아 베스트바 50</span>
+                  <span class="tag">그랩 5분</span>
+                </div>
+                <div class="event-note">아시아 베스트바 50 진입. 파스타 강추, 창의적 칵테일. 일찍 가야 자리 있음. <strong>나나제인 친구가 강추했던 곳!</strong></div>
+                <div class="event-actions">
+                  <a class="action-link" href="https://www.google.com/maps/place/?q=place_id:ChIJFwojs_Q72jARqGChQvHrDfQ" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                    구글맵
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="event" style="border: 2px solid #d4e0ff; background: linear-gradient(180deg, #f9fbff 0%, #fff 100%);">
+            <div class="event-time">19:45<span class="dur">출국</span></div>
+            <div class="event-body">
+              <div class="event-thumb">
+                <div class="thumb-fallback blue">🛫</div>
+              </div>
+              <div class="event-content">
+                <div class="event-title">호텔 짐 픽업 → 공항</div>
+                <div class="event-en">LJ0010 · 21:45 출국</div>
+                <div class="event-tags">
+                  <span class="tag blue">슬비·성결 출국</span>
+                </div>
+                <div class="event-note">2시간 전 도착. 굿바이 치앙마이 🌿</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ========== BUDGET ========== -->
+<section class="section">
+  <div class="wrap">
+    <h2>💵 1인 예산</h2>
+    <p class="section-sub">셋이 N/3로 나눠 부담 · 항공·숙박 제외 · 환율 1 THB ≈ 45원</p>
+
+    <div class="budget-grid">
+      <div class="budget-table">
+        <div class="budget-row">
+          <div class="budget-label">식사 (4일 × 3끼)<span class="desc">로컬 식당·시장 음식 평균</span></div>
+          <div class="budget-amount">120,000원</div>
+        </div>
+        <div class="budget-row">
+          <div class="budget-label">카페·간식<span class="desc">블루커피·아카아마 등 매일</span></div>
+          <div class="budget-amount">35,000원</div>
+        </div>
+        <div class="budget-row">
+          <div class="budget-label">마사지·스파<span class="desc">부리다라 + 릴라 (2회)</span></div>
+          <div class="budget-amount">90,000원</div>
+        </div>
+        <div class="budget-row">
+          <div class="budget-label">그랩 이동<span class="desc">공항 왕복 + 외곽 · 셋이 N/3</span></div>
+          <div class="budget-amount">30,000원</div>
+        </div>
+        <div class="budget-row">
+          <div class="budget-label">입장료·관광<span class="desc">왓 체디루앙 등</span></div>
+          <div class="budget-amount">5,000원</div>
+        </div>
+        <div class="budget-row">
+          <div class="budget-label">쇼핑·기념품<span class="desc">징짜이·코코넛·PLAY WORKS</span></div>
+          <div class="budget-amount">80,000원</div>
+        </div>
+        <div class="budget-row">
+          <div class="budget-label">야시장·바·음료<span class="desc">마호리 재즈바·바산·야시장</span></div>
+          <div class="budget-amount">50,000원</div>
+        </div>
+        <div class="budget-row">
+          <div class="budget-label">예비비<span class="desc">팁·잡비·비상금</span></div>
+          <div class="budget-amount">30,000원</div>
+        </div>
+        <div class="budget-row total">
+          <div class="budget-label">1인 총 예상</div>
+          <div class="budget-amount">440,000원</div>
+        </div>
+      </div>
+
+      <div class="budget-cards">
+        <div class="budget-card">
+          <div class="card-label">하루 평균</div>
+          <div class="card-amount accent">88,000원</div>
+          <div class="card-sub">1인 / 일</div>
+        </div>
+        <div class="budget-card">
+          <div class="card-label">기존 예산</div>
+          <div class="card-amount">320,000원</div>
+          <div class="card-sub">엑셀 시트 기준</div>
+        </div>
+        <div class="budget-card">
+          <div class="card-label">권장 예산</div>
+          <div class="card-amount accent">450,000원</div>
+          <div class="card-sub">여유롭게</div>
+        </div>
+        <div class="budget-card">
+          <div class="card-label">현금 환전</div>
+          <div class="card-amount">5,000 THB</div>
+          <div class="card-sub">≈ 1인 22만원</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== TIPS ========== -->
+<section class="section">
+  <div class="wrap">
+    <h2>💡 알아두면 좋은 것들</h2>
+    <p class="section-sub">출발 전 한 번 더 체크</p>
+
+    <div class="tips-grid">
+      <div class="tip-card">
+        <h4>💧 더위 대비</h4>
+        <p>5월 치앙마이는 35–37℃. 13–16시 외출은 체력만 깎임. 양산·모자·선크림·물병 필수. 한낮은 무조건 실내 또는 호텔 풀.</p>
+      </div>
+      <div class="tip-card">
+        <h4>💳 결제 수단</h4>
+        <p>대부분 카드 가능. 시장·로컬 식당(차다·카오소이쿤야이·떠이딤섬)은 현금만. 1인 5,000바트 환전 권장.</p>
+      </div>
+      <div class="tip-card">
+        <h4>🚕 그랩 사용</h4>
+        <p>현지 SIM/eSIM 또는 호텔 와이파이로 호출. 일요 워킹스트리트 날(5/25 저녁)은 호텔 앞 차량 통제, 1–2블록 걸어가야 함.</p>
+      </div>
+      <div class="tip-card">
+        <h4>👗 복장</h4>
+        <p>사원 방문 시 어깨·무릎 가리기(스카프 1장이면 OK). 그 외엔 편한 차림. 마사지샵엔 일회용 옷 줘서 편하게 받을 수 있음.</p>
+      </div>
+      <div class="tip-card">
+        <h4>📞 예약 권장</h4>
+        <p><strong>부리다라 스파</strong>는 오전 중 예약. <strong>마호리 재즈바</strong>는 9시 전 도착. <strong>바.산</strong>도 일찍 가기.</p>
+      </div>
+      <div class="tip-card">
+        <h4>⏰ 휴무 주의</h4>
+        <p>코코넛마켓·징짜이·우알라이는 요일 한정. 카오소이쿤야이는 일요일 휴무·14시까지. 까이양 청더이는 월요일 휴무.</p>
+      </div>
+      <div class="tip-card">
+        <h4>🩹 비상약</h4>
+        <p>지사제·진통제·소화제 챙기기. 향신료 적응 안 되거나 시장 음식 후 배탈 가능성. 호텔 근처 7-Eleven 도보 3분.</p>
+      </div>
+      <div class="tip-card">
+        <h4>🧴 우선순위</h4>
+        <p>꼭 하고 싶은 것: 호텔 풀, 부리다라 스파, 코코넛/징짜이 마켓, 일요 워킹스트리트, 마사지 1회. 나머지는 컨디션 봐가며.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    made for 은빈<span class="dot">·</span>성결<span class="dot">·</span>슬비<br>
+    <span style="opacity:0.6">May 22–26, 2026 · Chiang Mai</span>
+  </div>
+</footer>
+
+<script>
+  // === Tab switching with swiper sync ===
+  const tabs = document.querySelectorAll('.tab');
+  const swiper = document.getElementById('swiper');
+  const panels = document.querySelectorAll('.day-panel');
+
+  function setActive(index) {
+    tabs.forEach((t, i) => t.classList.toggle('active', i === index));
+  }
+
+  tabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => {
+      const panel = panels[index];
+      const panelLeft = panel.offsetLeft;
+      const wrapLeft = swiper.offsetLeft;
+      swiper.scrollTo({ left: panel.offsetLeft - wrapLeft, behavior: 'smooth' });
+      setActive(index);
+    });
+  });
+
+  // Detect which panel is currently in view
+  let scrollTimer;
+  swiper.addEventListener('scroll', () => {
+    clearTimeout(scrollTimer);
+    scrollTimer = setTimeout(() => {
+      const scrollLeft = swiper.scrollLeft;
+      const width = swiper.clientWidth;
+      const index = Math.round(scrollLeft / width);
+      if (index >= 0 && index < tabs.length) setActive(index);
+
+      // also scroll the tab into view
+      const activeTab = tabs[index];
+      if (activeTab) {
+        activeTab.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+      }
+    }, 100);
+  });
+</script>
+
+</body>
+</html>
